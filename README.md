@@ -17,8 +17,8 @@ This solution provides a set of projects for converting AUD to USD by calling th
 ## Potential Improvements  
 
 - Authentication: protect the currency converter. The ExchangeRate API is paid, so usage incurs costs.
-- Throttling Policy: safeguard both APIs against excessive requests  
-- Secret Management: store API keys securely (e.g., Azure Key Vault, AWS Secrets Manager)  
+- Throttling Policy: safeguard both APIs against excessive requests.
+- Secret Management: store API keys securely (e.g., Azure Key Vault, AWS Secrets Manager).
 - Error Handling & Logging: add structured logging (e.g., Serilog, Application Insights) for proactive error tracking.
 - Docker Compose: for gaining more control over the tests runtime configuration.
 - CI/CD Integration: add tests to the pipeline.
