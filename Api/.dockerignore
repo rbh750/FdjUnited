@@ -1,0 +1,20 @@
+# Simple .dockerignore for Currency Converter API
+
+# Build output
+**/bin/
+**/obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+
+# Test results
+TestResults/
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
